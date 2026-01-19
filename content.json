@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "title": "Produto Revolucionário - Minha Empresa"
+  },
+  "hero": {
+    "headline": "Aumente sua produtividade em 200% com nossa plataforma",
+    "subheadline": "A solução definitiva para gerenciar tarefas, equipes e prazos sem perder a cabeça.",
+    "ctaText": "Começar Teste Grátis",
+    "ctaLink": "#planos",
+    "image": "/assets/images/img-900px-512px.jpg"
+  },
+  "steps": [
+    {
+      "step": "1",
+      "title": "Crie sua conta",
+      "desc": "Cadastro rápido em menos de 2 minutos sem cartão de crédito."
+    },
+    {
+      "step": "2",
+      "title": "Configure seu time",
+      "desc": "Convide seus colaboradores e defina as permissões de acesso."
+    },
+    {
+      "step": "3",
+      "title": "Acompanhe resultados",
+      "desc": "Visualize relatórios em tempo real e tome decisões melhores."
+    }
+  ],
+  "features": [
+    {
+      "title": "Relatórios Automáticos",
+      "desc": "Esqueça as planilhas manuais. Receba tudo por e-mail."
+    },
+    {
+      "title": "Gestão de Prazos",
+      "desc": "Alertas inteligentes para que nenhum prazo seja perdido."
+    },
+    {
+      "title": "Suporte 24/7",
+      "desc": "Nossa equipe está sempre pronta para ajudar você."
+    }
+  ],
+  "pricing": [
+    {
+      "name": "Básico",
+      "price": "R$29/mês",
+      "desc": "Para freelancers.",
+      "features": [
+        { "text": "1 Usuário", "included": true },
+        { "text": "5 Projetos", "included": true },
+        { "text": "Suporte por Email", "included": true },
+        { "text": "API Dedicada", "included": false },
+        { "text": "Gerente de Conta", "included": false }
+      ],
+      "highlight": false,
+      "btnText": "Escolher Básico"
+    },
+    {
+      "name": "Pro",
+      "price": "R$99/mês",
+      "desc": "Para pequenas equipes.",
+      "features": [
+        { "text": "5 Usuários", "included": true },
+        { "text": "Projetos Ilimitados", "included": true },
+        { "text": "Suporte Prioritário", "included": true },
+        { "text": "API Dedicada", "included": true },
+        { "text": "Gerente de Conta", "included": false }
+      ],
+      "highlight": true,
+      "btnText": "Escolher Pro"
+    },
+    {
+      "name": "Enterprise",
+      "price": "Sob Consulta",
+      "desc": "Para grandes corporações.",
+      "features": [
+        { "text": "Usuários Ilimitados", "included": true },
+        { "text": "Projetos Ilimitados", "included": true },
+        { "text": "Suporte 24/7", "included": true },
+        { "text": "API Dedicada", "included": true },
+        { "text": "Gerente de Conta", "included": true }
+      ],
+      "highlight": false,
+      "btnText": "Falar com Vendas"
+    }
+  ],
+  "socialProof": {
+    "title": "Confiança e Credibilidade",
+    "companiesTitle": "Empresas que confiam em nosso serviço:",
+    "companies": [
+      "https://placehold.co/150x50/e2e8f0/64748b?text=LOGO+1",
+      "https://placehold.co/150x50/e2e8f0/64748b?text=LOGO+2",
+      "https://placehold.co/150x50/e2e8f0/64748b?text=LOGO+3",
+      "https://placehold.co/150x50/e2e8f0/64748b?text=LOGO+4"
+    ],
+    "securityTitle": "Segurança e Garantia:",
+    "securityBadges": [
+      {
+        "icon": "🔒",
+        "text": "Dados Criptografados",
+        "color": "bg-green-100 text-green-700"
+      },
+      {
+        "icon": "🛡️",
+        "text": "Garantia de 7 Dias",
+        "color": "bg-blue-100 text-blue-700"
+      },
+      {
+        "icon": "✅",
+        "text": "Compra Segura",
+        "color": "bg-yellow-100 text-yellow-700"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Preciso de cartão de crédito?",
+      "answer": "Não para o plano gratuito. Apenas para os planos pagos após o teste."
+    },
+    {
+      "question": "Posso cancelar quando quiser?",
+      "answer": "Sim, não há fidelidade em nenhum dos nossos planos."
+    }
+  ]
+}
